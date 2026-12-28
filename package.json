@@ -1,0 +1,1 @@
+﻿{"name":"window-replay","private":true,"type":"module","scripts":{"start":"node src/index.mjs"}}
